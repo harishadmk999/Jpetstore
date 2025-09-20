@@ -1,0 +1,10 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1756703010270,695,GET Post,200,OK,Thread Group 1-1,text,true,,1492,169,1,1,https://jsonplaceholder.typicode.com/posts/1,695,0,548
+1756703010970,235,POST New Post,201,Created,Thread Group 1-1,text,true,,1408,268,1,1,https://jsonplaceholder.typicode.com/posts,235,0,0
+1756703010141,930,Try Block,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-1,,true,,2900,437,1,1,null,930,161,548
+1756703076805,398,GET Post,200,OK,Thread Group 1-2,text,true,,1492,169,1,1,https://jsonplaceholder.typicode.com/posts/1,397,0,264
+1756703077205,228,POST New Post,201,Created,Thread Group 1-2,text,true,,1401,265,1,1,https://jsonplaceholder.typicode.com/posts,228,0,0
+1756703076804,626,Try Block,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-2,,true,,2893,434,1,1,null,625,4,264
+1756703143476,404,GET Post,200,OK,Thread Group 1-3,text,true,,1492,169,1,1,https://jsonplaceholder.typicode.com/posts/1,404,0,275
+1756703143882,413,POST New Post,201,Created,Thread Group 1-3,text,true,,1418,277,1,1,https://jsonplaceholder.typicode.com/posts,412,0,0
+1756703143474,817,Try Block,200,"Number of samples in transaction : 2, number of failing samples : 0",Thread Group 1-3,,true,,2910,446,1,1,null,816,5,275

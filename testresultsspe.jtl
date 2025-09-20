@@ -1,0 +1,64 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1757256924295,2749,Launch URL,200,,Login 1-1,text,true,,5664,1119,1,1,https://petstore.octoperf.com/actions/Catalog.action,2748,0,2242
+1757256927051,352,launch URL-19,200,,Login 1-1,text,true,,16590,1091,1,1,https://petstore.octoperf.com/images/logo-topbar.svg,345,0,0
+1757256924058,3101,Launch URL,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,22254,2210,1,1,null,3093,244,2242
+1757256933861,436,launch URL-23,200,,Login 1-1,text,true,,4093,1272,1,1,https://petstore.octoperf.com/actions/Account.action;jsessionid=4D9772148A481413DC82BF2C486D8696?signonForm=,436,0,0
+1757256927404,436,launch URL-01,200,"Number of samples in transaction : 1, number of failing samples : 0",Login 1-1,,true,,4093,1272,1,1,null,436,6463,0
+1757256934303,1104,Click Login,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,10520,4330,1,1,null,0,12399,0
+1757256946698,740,Click Login,200,,Login 1-1,text,true,,5375,3031,1,1,https://petstore.octoperf.com/actions/Catalog.action,373,0,0
+1757256946698,373,Click Login-0,302,,Login 1-1,,true,,230,1645,1,1,https://petstore.octoperf.com/actions/Account.action,373,0,0
+1757256947074,364,Click Login-1,200,,Login 1-1,text,true,,5145,1386,1,1,https://petstore.octoperf.com/actions/Catalog.action,363,0,0
+1757256947439,364,Click Login,200,,Login 1-1,text,true,,5145,1299,1,1,https://petstore.octoperf.com/actions/Catalog.action,363,0,0
+1757256947806,1122,Click Sign out ,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,10251,3657,1,2,null,0,5646,0
+1757256953450,714,Click Sign out ,200,,Login 1-1,text,true,,5278,2441,1,2,https://petstore.octoperf.com/actions/Catalog.action,351,0,0
+1757256953450,351,Click Sign out -0,302,,Login 1-1,,true,,230,1225,1,2,https://petstore.octoperf.com/actions/Account.action?signoff=,351,0,0
+1757256953801,363,Click Sign out -1,200,,Login 1-1,text,true,,5048,1216,1,2,https://petstore.octoperf.com/actions/Catalog.action,362,0,0
+1757256954165,408,Click Sign out ,200,,Login 1-1,text,true,,4973,1216,1,2,https://petstore.octoperf.com/actions/Catalog.action,407,0,0
+1757256954576,407,Launch URL,200,,Login 1-1,text,true,,4973,1172,1,2,https://petstore.octoperf.com/actions/Catalog.action,407,0,0
+1757256954984,753,launch URL-19,200,,Login 1-1,text,true,,16590,1092,1,2,https://petstore.octoperf.com/images/logo-topbar.svg,407,0,0
+1757256954575,1160,Launch URL,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,21563,2264,1,2,null,814,3,0
+1757256962173,384,launch URL-23,200,,Login 1-1,text,true,,4095,1273,1,2,https://petstore.octoperf.com/actions/Account.action;jsessionid=4D9772148A481413DC82BF2C486D8696?signonForm=,384,0,0
+1757256955738,384,launch URL-01,200,"Number of samples in transaction : 1, number of failing samples : 0",Login 1-1,,true,,4095,1273,1,2,null,384,6438,0
+1757256974403,1384,search hit url,200,,Search 2-1,text,true,,5664,1094,1,2,https://petstore.octoperf.com/actions/Catalog.action,1382,0,1058
+1757256954079,1384,search hit url,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,5664,1094,1,2,null,1382,20324,1058
+1757256962560,1139,Click Login,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,10520,4332,1,2,null,0,12479,0
+1757256975038,765,Click Login,200,,Login 1-1,text,true,,5375,3033,1,2,https://petstore.octoperf.com/actions/Catalog.action,424,0,0
+1757256975038,424,Click Login-0,302,,Login 1-1,,true,,230,1646,1,2,https://petstore.octoperf.com/actions/Account.action,424,0,0
+1757256975463,340,Click Login-1,200,,Login 1-1,text,true,,5145,1387,1,2,https://petstore.octoperf.com/actions/Catalog.action,339,0,0
+1757256975804,374,Click Login,200,,Login 1-1,text,true,,5145,1299,1,2,https://petstore.octoperf.com/actions/Catalog.action,373,0,0
+1757256976179,1221,Click Sign out ,200,"Number of samples in transaction : 2, number of failing samples : 0",Login 1-1,,true,,10251,3663,1,2,null,0,5640,0
+1757256981817,813,Click Sign out ,200,,Login 1-1,text,true,,5278,2445,1,2,https://petstore.octoperf.com/actions/Catalog.action,402,0,0
+1757256981817,402,Click Sign out -0,302,,Login 1-1,,true,,230,1227,1,2,https://petstore.octoperf.com/actions/Account.action?signoff=,402,0,0
+1757256982220,410,Click Sign out -1,200,,Login 1-1,text,true,,5048,1218,1,2,https://petstore.octoperf.com/actions/Catalog.action,409,0,0
+1757256982631,408,Click Sign out ,200,,Login 1-1,text,true,,4973,1218,1,2,https://petstore.octoperf.com/actions/Catalog.action,408,0,0
+1757256991785,369,search click advanced,200,,Search 2-1,text,true,,4097,1274,1,1,https://petstore.octoperf.com/actions/Account.action;jsessionid=2A9112747FACA15195D837DAAA38D440?signonForm=,368,0,0
+1757256975788,369,search click advanced,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,4097,1274,1,1,null,368,15999,0
+1757256992156,1186,search login,200,"Number of samples in transaction : 2, number of failing samples : 0",Search 2-1,,true,,10520,4336,1,1,null,0,20211,0
+1757257012365,781,search login,200,,Search 2-1,text,true,,5375,3035,1,1,https://petstore.octoperf.com/actions/Catalog.action,370,0,0
+1757257012365,370,search login-0,302,,Search 2-1,,true,,230,1647,1,1,https://petstore.octoperf.com/actions/Account.action,370,0,0
+1757257012735,411,search login-1,200,,Search 2-1,text,true,,5145,1388,1,1,https://petstore.octoperf.com/actions/Catalog.action,410,0,0
+1757257013148,405,search login,200,,Search 2-1,text,true,,5145,1301,1,1,https://petstore.octoperf.com/actions/Catalog.action,405,0,0
+1757257013553,407,search_ Search fish,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,4218,1567,1,1,null,0,9119,0
+1757257022671,407,search_ Search fish,200,,Search 2-1,text,true,,4218,1567,1,1,https://petstore.octoperf.com/actions/Catalog.action,407,0,0
+1757257023080,1809,search_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Search 2-1,,true,,10251,3663,1,1,null,0,18678,779
+1757257041756,1470,search_signout,200,,Search 2-1,text,true,,5278,2445,1,1,https://petstore.octoperf.com/actions/Catalog.action,1123,0,779
+1757257041756,1123,search_signout-0,302,,Search 2-1,,true,,230,1227,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,1123,0,779
+1757257042879,347,search_signout-1,200,,Search 2-1,text,true,,5048,1218,1,1,https://petstore.octoperf.com/actions/Catalog.action,347,0,0
+1757257043227,339,search_signout,200,,Search 2-1,text,true,,4973,1218,1,1,https://petstore.octoperf.com/actions/Catalog.action,339,0,0
+1757257063862,347,search hit url,200,,Search 2-1,text,true,,4973,1148,1,1,https://petstore.octoperf.com/actions/Catalog.action,346,0,0
+1757257043567,347,search hit url,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,4973,1148,1,1,null,346,20296,0
+1757257080152,347,search click advanced,200,,Search 2-1,text,true,,4095,1274,1,1,https://petstore.octoperf.com/actions/Account.action;jsessionid=2A9112747FACA15195D837DAAA38D440?signonForm=,347,0,0
+1757257064211,347,search click advanced,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,4095,1274,1,1,null,347,15946,0
+1757257080503,1134,search login,200,"Number of samples in transaction : 2, number of failing samples : 0",Search 2-1,,true,,10520,4335,1,1,null,0,20206,0
+1757257100708,807,search login,200,,Search 2-1,text,true,,5375,3035,1,1,https://petstore.octoperf.com/actions/Catalog.action,397,0,0
+1757257100708,397,search login-0,302,,Search 2-1,,true,,230,1647,1,1,https://petstore.octoperf.com/actions/Account.action,397,0,0
+1757257101106,409,search login-1,200,,Search 2-1,text,true,,5145,1388,1,1,https://petstore.octoperf.com/actions/Catalog.action,409,0,0
+1757257101516,327,search login,200,,Search 2-1,text,true,,5145,1300,1,1,https://petstore.octoperf.com/actions/Catalog.action,326,0,0
+1757257101844,1156,search_ Search fish,200,"Number of samples in transaction : 1, number of failing samples : 0",Search 2-1,,true,,4218,1567,1,1,null,0,9062,774
+1757257110905,1156,search_ Search fish,200,,Search 2-1,text,true,,4218,1567,1,1,https://petstore.octoperf.com/actions/Catalog.action,1155,0,774
+1757257112062,1058,search_signout,200,"Number of samples in transaction : 2, number of failing samples : 0",Search 2-1,,true,,10251,3664,1,1,null,0,18684,0
+1757257130745,731,search_signout,200,,Search 2-1,text,true,,5278,2446,1,1,https://petstore.octoperf.com/actions/Catalog.action,381,0,0
+1757257130745,381,search_signout-0,302,,Search 2-1,,true,,230,1227,1,1,https://petstore.octoperf.com/actions/Account.action?signoff=,381,0,0
+1757257131127,349,search_signout-1,200,,Search 2-1,text,true,,5048,1219,1,1,https://petstore.octoperf.com/actions/Catalog.action,348,0,0
+1757257131477,327,search_signout,200,,Search 2-1,text,true,,4973,1218,1,1,https://petstore.octoperf.com/actions/Catalog.action,327,0,0
+1757257131806,0,search hit url,200,"Number of samples in transaction : 1, number of failing samples : 0",,,true,,0,0,0,0,null,0,20354,0
